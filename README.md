@@ -4,7 +4,7 @@ A full-stack web application built with **Astro** (frontend) and **Hono** (backe
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 webdevelop/
@@ -33,15 +33,17 @@ webdevelop/
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
+
 - Node.js 22.12.0 or higher
 - npm or yarn
 
 ### Setup Instructions
 
 #### **1. Frontend (Astro)**
+
 ```bash
 cd astro-frontend
 
@@ -60,6 +62,7 @@ npm run build
 ---
 
 #### **2. Backend (Hono)**
+
 ```bash
 cd hono-backend
 
@@ -80,32 +83,36 @@ npm start
 
 ---
 
-## 📚 What I Learned
+## What I Learned
 
-### **Astro Framework**
-- ✅ Server-side rendering with Astro components
-- ✅ React component integration within Astro
-- ✅ File-based routing system
-- ✅ CSS styling with Tailwind CSS
-- ✅ Static site generation and optimization
+### Astro Framework
 
-### **Hono Framework**
-- ✅ Building fast REST APIs with Hono
-- ✅ Server-side form handling with `useActionState`
-- ✅ OpenAPI/Swagger documentation setup
-- ✅ CORS middleware configuration
-- ✅ Static file serving with `serveStatic`
-- ✅ TypeScript support for type-safe APIs
+- Server-side rendering with Astro components
+- React component integration within Astro
+- File-based routing system
+- CSS styling with Tailwind CSS
+- Static site generation and optimization
+
+### Hono Framework
+
+- Building fast REST APIs with Hono
+- Server-side form handling with useActionState
+- OpenAPI/Swagger documentation setup
+- CORS middleware configuration
+- Static file serving with serveStatic
+- TypeScript support for type-safe APIs
 
 ---
 
-## 🔗 API Endpoints
+## API Endpoints
 
-### **Root Endpoint**
-- **GET** `/` - Returns a welcome HTML page with styled interface
+### Root Endpoint
 
-### **User API**
-- **GET** `/user` - Returns user information in JSON format
+- GET `/` - Returns a welcome HTML page with styled interface
+
+### User API
+
+- GET `/user` - Returns user information in JSON format
   ```json
   {
     "name": "Sonu",
@@ -113,34 +120,39 @@ npm start
   }
   ```
 
-### **API Documentation**
-- **GET** `/docs` - OpenAPI/Swagger documentation (auto-generated)
+### API Documentation
 
-### **Static Files**
-- **GET** `/images/*` - Serve static images from `public/images/`
+- GET `/docs` - OpenAPI/Swagger documentation (auto-generated)
+
+### Static Files
+
+- GET `/images/*` - Serve static images from `public/images/`
 
 ---
 
-## 🛠 Key Features
+## Key Features
 
 ### Frontend Features
-- ✨ Interactive counter component with React
-- 🎨 Beautiful hero section with animations
-- 📱 Responsive design with Tailwind CSS
-- 🔗 Multiple pages (Home, About, Article)
+
+- Interactive counter component with React
+- Beautiful hero section with animations
+- Responsive design with Tailwind CSS
+- Multiple pages (Home, About, Article)
 
 ### Backend Features
-- 🚀 High-performance API server
-- 📖 Automatic OpenAPI documentation
-- 🔐 CORS support for cross-origin requests
-- 🖼 Static file serving (images, assets)
-- ✅ Type-safe API with Zod validation
+
+- High-performance API server
+- Automatic OpenAPI documentation
+- CORS support for cross-origin requests
+- Static file serving (images, assets)
+- Type-safe API with Zod validation
 
 ---
 
-## 📦 Dependencies
+## Dependencies
 
 ### Frontend (Astro)
+
 - `astro` - Static site generator
 - `@astrojs/react` - React integration
 - `react` & `react-dom` - UI library
@@ -148,6 +160,7 @@ npm start
 - `@tailwindcss/vite` - Tailwind Vite plugin
 
 ### Backend (Hono)
+
 - `hono` - Web framework
 - `@hono/node-server` - Node.js server adapter
 - `@hono/zod-openapi` - OpenAPI with Zod
@@ -156,30 +169,34 @@ npm start
 
 ---
 
-## 🧪 Running Both Services Simultaneously
+## Running Both Services Simultaneously
 
 Open two terminals:
 
 **Terminal 1 - Frontend:**
+
 ```bash
 cd astro-frontend && npm run dev
 ```
 
 **Terminal 2 - Backend:**
+
 ```bash
 cd hono-backend && npm run dev
 ```
 
 Then access:
+
 - Frontend: http://localhost:4321/
 - Backend API: http://localhost:4000/
 - API Docs: http://localhost:4000/docs
 
 ---
 
-## 📝 Scripts
+## Scripts
 
 ### Frontend Scripts
+
 ```bash
 npm run dev      # Start development server
 npm run build    # Build for production
@@ -188,6 +205,7 @@ npm run astro    # Run astro commands
 ```
 
 ### Backend Scripts
+
 ```bash
 npm run dev      # Start development server with hot reload
 npm run build    # Compile TypeScript
@@ -196,27 +214,30 @@ npm start        # Run compiled production build
 
 ---
 
-## 🔧 Configuration
+## Configuration
 
 ### Frontend Configuration
+
 - **Astro Config:** [astro-frontend/astro.config.mjs](astro-frontend/astro.config.mjs)
 - **TypeScript Config:** [astro-frontend/tsconfig.json](astro-frontend/tsconfig.json)
 
 ### Backend Configuration
+
 - **TypeScript Config:** [hono-backend/tsconfig.json](hono-backend/tsconfig.json)
 
 ---
 
-## 📧 About
+## About
 
 This project showcases full-stack web development with modern JavaScript frameworks. It's built to demonstrate:
+
 - Frontend: Component-based architecture with Astro
 - Backend: RESTful API design with Hono
 - DevOps: Git version control and deployment-ready structure
 
 ---
 
-## 🎓 Learning Path
+## Learning Path
 
 1. **Started with Astro** - Understanding component-based frontend architecture
 2. **Moved to Hono** - Learning backend API development
@@ -225,9 +246,10 @@ This project showcases full-stack web development with modern JavaScript framewo
 
 ---
 
-## 📞 Support
+## Support
 
 For questions or issues:
+
 1. Check the official documentation:
    - [Astro Docs](https://docs.astro.build)
    - [Hono Docs](https://hono.dev)
@@ -236,6 +258,5 @@ For questions or issues:
 
 ---
 
-**Created with ❤️ by Sonu**
-
+Created by Sonu
 Last Updated: May 9, 2026
